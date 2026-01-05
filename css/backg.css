@@ -1,0 +1,120 @@
+/* Logo */
+.logo {
+  width: auto;
+  height: auto;
+  background-color: transparent;
+  image-rendering: pixelated;
+}
+
+/* ------------------
+        Nav
+   ------------------ */
+
+.navbar-brand img,
+.footer-title img {
+  width: 60px;
+  height: 60px;
+  background-color: transparent;
+}
+
+/* ------------------
+        Index
+   ------------------ */
+
+.hero-overlay {
+  opacity: 0.4;
+  background-image: url('../image/vid1.gif');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+}
+
+.icon {
+  text-align: center;
+}
+
+/* ------------------
+        PC Games Page
+   ------------------ */
+
+.image10 {
+  background-image: url('../image/pcset1.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position-y: top;
+}
+
+.image11 {
+  background-image: url('../image/pcset2.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+/* ------------------
+        Console Page
+   ------------------ */
+
+.image15 {
+  background-image: url('../image/PS5.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.image16 {
+  background-image: url('../image/XBox.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: bottom;
+}
+
+.image17 {
+  background-image: url('../image/nintendo.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position-y: -250px;
+}
+
+/* Console Setup Area */
+.image24 { 
+  background-image: url('../image/room.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+/* ------------------
+     Board & Card Page
+   ------------------ */
+
+.image25 {
+  background-image: url('../image/board.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.image26 {
+  background-image: url('../image/card.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.image27 {
+  background-image: url('../image/dog.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-position-y: -30px;
+}
+
+.image32 {
+  background-image: url('../image/BCarea.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}

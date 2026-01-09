@@ -215,7 +215,36 @@ function showToast(message) {
 // Open checkout modal handler
 if (checkoutBtn) {
     checkoutBtn.addEventListener('click', () => {
-        const checkoutModal = new bootstrap.Modal(document.getElementById('checkoutModal'));
-        checkoutModal.show();
+        const userId = checkoutBtn.getAttribute('data-user-id');
+        if (!userId || userId === "") {
+            // Redirect to login page
+            window.location.href = "../login.php"; 
+        } else {
+            // User is logged in, show the existing checkout modal
+            const checkoutModal = new bootstrap.Modal(document.getElementById('checkoutModal'));
+            checkoutModal.show();
+        }
+        
     });
 }
+// if (checkoutBtn) {
+//     checkoutBtn.addEventListener('click', () => {
+//         const userId = checkoutBtn.getAttribute('data-user-id');
+//  if (userId && userId !== "") {
+//         //     // USER IS LOGGED IN: Show the real checkout modal
+//         //     const checkoutModal = new bootstrap.Modal(document.getElementById('checkoutModal'));
+        //     checkoutModal.show();
+        // } else {
+        //     // USER IS NOT LOGGED IN: Show the login prompt modal
+        //     const loginModal = new bootstrap.Modal(document.getElementById('loginPromptModal'));
+        //     loginModal.show();
+        // }
+        // Check if user_id is empty or null
+
+// if (checkoutBtn) {
+//     checkoutBtn.addEventListener('click', () => {
+//         const checkoutModal = new bootstrap.Modal(document.getElementById('checkoutModal'));
+//         checkoutModal.show();
+//     });
+// }
+

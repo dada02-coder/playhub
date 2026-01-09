@@ -40,7 +40,7 @@ if (isset($_POST['action'])) {
         }
 
         // Failed
-        header("Location: login.php?error=Invalid credentials");
+        header("Location: login.php?error=Invalid credentials! Register if you don't have an account");
         exit();
     }
 

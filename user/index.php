@@ -19,7 +19,7 @@ while ($row = $gallery->fetch_assoc())
 
 <!-- Hero Section -->
 <section class="hero-section"
-    style="<?php echo ($hero && $hero['image_url']) ? 'background-image: url(' . $hero['image_url'] . ');' : ''; ?>">
+    style="<?php echo ($hero && $hero['image_url']) ? 'background-image: url(' . $hero['image_url'] . ');' : ''; ?> background-position: right;">
     <div class="hero-overlay"></div>
     <!-- HERO BACKGROUND IMAGE -->
     <div class="container h-100">

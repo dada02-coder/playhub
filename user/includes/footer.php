@@ -20,11 +20,11 @@
                 <span class="h5 text-accent" id="cart-total">₱0.00</span>
             </div>
             <!-- Check if the current page is a PHP file to determine the correct target -->
-            <?php
-
-            //Shop.js handles the click. The ID is #checkout-btn. 
-            ?>
-            <button class="btn btn-primary w-100" id="checkout-btn" disabled>Proceed to Checkout</button>
+            <!-- Shop.js handles the click. The ID is #checkout-btn. wont proceed if not logged in -->
+             <button class="btn btn-primary w-100" id="checkout-btn" data-user-id="<?php echo isset($_SESSION['user_id']) ? $_SESSION['user_id'] : ''; ?>"
+                >Proceed to Checkout</button>
+            
+            <!-- <button class="btn btn-primary w-100" id="checkout-btn" disabled>Proceed to Checkout</button> -->
         </div>
     </div>
 </div>
@@ -120,7 +120,8 @@
 <footer class="footer py-5">
     <div class="container">
         <div class="row">
-            <div class="col-4 mb-4">
+            <div class="col-12 mb-4">
+                <!-- <div class="col-4"> -->
                 <h5 class="footer-title">
                     Nøøk Gaming cafe
                 </h5>
@@ -135,7 +136,7 @@
                     <a href="#" class="social-link"><i class="fab fa-discord"></i></a>
                 </div>
             </div>
-            <div class="col-2 mb-4">
+            <div class="col-4">
                 <h6 class="footer-subtitle">Quick Links</h6>
                 <ul class="footer-links">
                     <li><a href="index.php">Home</a></li>
@@ -145,7 +146,7 @@
                     <li><a href="contact.php">Contact</a></li>
                 </ul>
             </div>
-            <div class="col-3 mb-4">
+            <div class="col-4">
                 <h6 class="footer-subtitle">Gaming Categories</h6>
                 <ul class="footer-links">
                     <li><a href="#">MOBA Games</a></li>
@@ -155,12 +156,12 @@
                     <li><a href="#">Card Games</a></li>
                 </ul>
             </div>
-            <div class="col-3 mb-4">
+            <div class="col-4">
                 <h6 class="footer-subtitle">Contact Info</h6>
                 <div class="footer-contact">
                     <p><i class="fas fa-map-marker-alt me-2"></i>Anonas</p>
                     <p><i class="fas fa-phone me-2"></i>+1 234-567-8910</p>
-                    <p><i class="fas fa-envelope me-2"></i>info@NookGaming.com</p>
+                    <p><i class="fas fa-envelope me-2"></i>info@NookGaming</p>
                     <p><i class="fas fa-clock me-2"></i>Open 24/7</p>
                 </div>
             </div>

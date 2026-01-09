@@ -3,7 +3,7 @@
     <footer class="footer py-5">
         <div class="container">
             <div class="row">
-                <div class="col-4 mb-4">
+                <div class="col-12 mb-4">
                     <h5 class="footer-title">
                         Nøøk Gaming cafe
                     </h5>
@@ -18,7 +18,7 @@
                         <a href="#" class="social-link"><i class="fab fa-discord"></i></a>
                     </div>
                 </div>
-                <div class="col-2 mb-4">
+                <div class="col-4 mb-4">
                     <h6 class="footer-subtitle">Quick Links</h6>
                     <ul class="footer-links">
                         <li><a href="indexadmin.php">Home</a></li>
@@ -28,7 +28,7 @@
                         <li><a href="contactadmin.php">Contact</a></li>
                     </ul>
                 </div>
-                <div class="col-3 mb-4">
+                <div class="col-4 mb-4">
                     <h6 class="footer-subtitle">Gaming Categories</h6>
                     <ul class="footer-links">
                         <li><a href="#">MOBA Games</a></li>
@@ -38,12 +38,12 @@
                         <li><a href="#">Card Games</a></li>
                     </ul>
                 </div>
-                <div class="col-3 mb-4">
+                <div class="col-4 mb-4">
                     <h6 class="footer-subtitle">Contact Info</h6>
                     <div class="footer-contact">
                         <p><i class="fas fa-map-marker-alt me-2"></i>Anonas</p>
                         <p><i class="fas fa-phone me-2"></i>+1 234-567-8910</p>
-                        <p><i class="fas fa-envelope me-2"></i>info@NookGaming.com</p>
+                        <p><i class="fas fa-envelope me-2"></i>info@NookGaming</p>
                         <p><i class="fas fa-clock me-2"></i>Open 24/7</p>
                     </div>
                 </div>

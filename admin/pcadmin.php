@@ -202,7 +202,7 @@ while ($row = $rates->fetch_assoc())
                     // Basic heuristic: if title contains 'Day' it was featured, or use DB badge
                     ?>
                     <div class="col-lg-4 col-md-6">
-                        <div class="pricing-card <?php echo $is_popular ? 'featured' : ''; ?>">
+                        <div class="pricing-card <?php echo $is_popular ? '' : ''; ?>">
                             <?php if ($is_popular): ?>
                                 <div class="pricing-badge">Most Popular</div><?php endif; ?>
                             <div class="pricing-header">
